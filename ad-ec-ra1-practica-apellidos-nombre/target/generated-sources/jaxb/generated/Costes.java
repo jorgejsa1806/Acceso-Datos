@@ -1,0 +1,100 @@
+//
+// Este archivo ha sido generado por Eclipse Implementation of JAXB v3.0.0 
+// Visite https://eclipse-ee4j.github.io/jaxb-ri 
+// Todas las modificaciones realizadas en este archivo se perderán si se vuelve a compilar el esquema de origen. 
+// Generado el: 2025.09.28 a las 11:14:49 AM CEST 
+//
+
+
+package generated;
+
+import java.math.BigDecimal;
+import jakarta.xml.bind.annotation.XmlAccessType;
+import jakarta.xml.bind.annotation.XmlAccessorType;
+import jakarta.xml.bind.annotation.XmlElement;
+import jakarta.xml.bind.annotation.XmlRootElement;
+import jakarta.xml.bind.annotation.XmlType;
+
+
+/**
+ * <p>Clase Java para anonymous complex type.
+ * 
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * 
+ * <pre>
+ * &lt;complexType&gt;
+ *   &lt;complexContent&gt;
+ *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *       &lt;sequence&gt;
+ *         &lt;element name="costesIndirectos" type="{http://www.w3.org/2001/XMLSchema}decimal"/&gt;
+ *         &lt;element name="costesDirectos" type="{http://www.w3.org/2001/XMLSchema}decimal"/&gt;
+ *       &lt;/sequence&gt;
+ *     &lt;/restriction&gt;
+ *   &lt;/complexContent&gt;
+ * &lt;/complexType&gt;
+ * </pre>
+ * 
+ * 
+ */
+@XmlAccessorType(XmlAccessType.FIELD)
+@XmlType(name = "", propOrder = {
+    "costesIndirectos",
+    "costesDirectos"
+})
+@XmlRootElement(name = "costes")
+public class Costes {
+
+    @XmlElement(required = true)
+    protected BigDecimal costesIndirectos;
+    @XmlElement(required = true)
+    protected BigDecimal costesDirectos;
+
+    /**
+     * Obtiene el valor de la propiedad costesIndirectos.
+     * 
+     * @return
+     *     possible object is
+     *     {@link BigDecimal }
+     *     
+     */
+    public BigDecimal getCostesIndirectos() {
+        return costesIndirectos;
+    }
+
+    /**
+     * Define el valor de la propiedad costesIndirectos.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link BigDecimal }
+     *     
+     */
+    public void setCostesIndirectos(BigDecimal value) {
+        this.costesIndirectos = value;
+    }
+
+    /**
+     * Obtiene el valor de la propiedad costesDirectos.
+     * 
+     * @return
+     *     possible object is
+     *     {@link BigDecimal }
+     *     
+     */
+    public BigDecimal getCostesDirectos() {
+        return costesDirectos;
+    }
+
+    /**
+     * Define el valor de la propiedad costesDirectos.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link BigDecimal }
+     *     
+     */
+    public void setCostesDirectos(BigDecimal value) {
+        this.costesDirectos = value;
+    }
+
+}
